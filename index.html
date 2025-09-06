@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFinds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen" class="screen active">
+        <div class="login-container">
+            <h1>EcoFinds</h1>
+            <input type="email" id="login-email" placeholder="Email">
+            <input type="password" id="login-password" placeholder="Password">
+            <button id="login-button">Login</button>
+            <p>Don't have an account? <span id="show-signup-link">Sign Up</span></p>
+        </div>
+    </div>
+
+    <div id="signup-screen" class="screen">
+        <div class="login-container">
+            <h1>Sign Up for EcoFinds</h1>
+            <input type="text" id="signup-username" placeholder="Username">
+            <input type="email" id="signup-email" placeholder="Email">
+            <input type="password" id="signup-password" placeholder="Password">
+            <button id="signup-button">Sign Up</button>
+            <p>Already have an account? <span id="show-login-link">Login</span></p>
+        </div>
+    </div>
+
+    <div id="product-feed-screen" class="screen">
+        <header>
+            <div class="header-left">
+                <h1>EcoFinds</h1>
+            </div>
+            <div class="header-center">
+                <input type="text" id="search-bar" placeholder="Search for items...">
+                <button id="search-button">🔍</button>
+            </div>
+            <div class="header-right">
+                <button id="my-listings-btn">My Listings</button>
+                <button id="cart-btn">Cart</button>
+                <button id="profile-btn">Profile</button>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </header>
+        <div class="category-filters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Electronics">Electronics</button>
+            <button class="filter-btn" data-category="Books">Books</button>
+            <button class="filter-btn" data-category="Apparel">Apparel</button>
+            <button class="filter-btn" data-category="Furniture">Furniture</button>
+        </div>
+        <div id="product-list">
+            </div>
+        <button id="add-product-btn" class="add-btn">+</button>
+    </div>
+
+    <div id="product-detail-screen" class="screen">
+        <header>
+            <button id="back-to-feed-btn">← Back</button>
+        </header>
+        <div id="product-detail-content">
+            </div>
+    </div>
+    
+    <div id="add-product-screen" class="screen">
+        <header>
+            <button id="back-from-add-btn">← Back</button>
+            <h2>Add New Product</h2>
+        </header>
+        <div class="form-container">
+            <input type="text" id="new-product-title" placeholder="Product Title">
+            <select id="new-product-category">
+                <option value="" disabled selected>Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Books">Books</option>
+                <option value="Apparel">Apparel</option>
+                <option value="Furniture">Furniture</option>
+            </select>
+            <textarea id="new-product-description" placeholder="Description"></textarea>
+            <input type="number" id="new-product-price" placeholder="Price" min="0">
+            <button id="add-image-placeholder-btn">+ Add Image (Placeholder)</button>
+            <div id="image-preview"></div>
+            <button id="submit-listing-btn">Submit Listing</button>
+        </div>
+    </div>
+
+    <div id="my-listings-screen" class="screen">
+        <header>
+            <button id="back-from-my-listings-btn">← Back</button>
+            <h2>My Listings</h2>
+        </header>
+        <div id="my-listings-list">
+            </div>
+    </div>
+    
+    <div id="user-dashboard-screen" class="screen">
+        <header>
+            <button id="back-from-dashboard-btn">← Back</button>
+            <h2>User Profile</h2>
+        </header>
+        <div class="user-profile-container">
+            <div class="profile-field">
+                <label>Username:</label>
+                <input type="text" id="profile-username" disabled>
+            </div>
+            <div class="profile-field">
+                <label>Email:</label>
+                <input type="email" id="profile-email" disabled>
+            </div>
+            <button id="edit-profile-btn">Edit Profile</button>
+            <button id="save-profile-btn" style="display: none;">Save Changes</button>
+            <button id="previous-purchases-btn">Previous Purchases</button>
+        </div>
+    </div>
+
+    <div id="cart-screen" class="screen">
+        <header>
+            <button id="back-from-cart-btn">← Back</button>
+            <h2>My Cart</h2>
+        </header>
+        <div id="cart-items">
+            </div>
+        <div id="cart-total-container">
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div id="previous-purchases-screen" class="screen">
+        <header>
+            <button id="back-from-purchases-btn">← Back</button>
+            <h2>Previous Purchases</h2>
+        </header>
+        <div id="previous-purchases-list">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
